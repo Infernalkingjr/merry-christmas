@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Christmas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-stage="title">
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<section class="screen on" data-for="title">
+  <div class="logo">
+    <h1>Merry Christmas</h1>
+    <p class="sub">for Mama and Lena</p>
+  </div>
+  <div class="startbox">
+    <button class="btn" data-next>Open</button>
+    <p class="hint">Sound on.</p>
+  </div>
+</section>
+
+<section class="screen" data-for="mama">
+  <article class="card">
+    <p class="to">To Mama,</p>
+    <p class="body">Thank you for being a great mom this year, even through the hard times. You kept going for us every single day, and I saw it. I love you.</p>
+    <p class="from">From Taeyang</p>
+  </article>
+  <button class="btn" data-next>Next</button>
+</section>
+
+<section class="screen" data-for="lena">
+  <article class="card">
+    <p class="to">To Lena,</p>
+    <p class="body">Thank you for being my sister. Someone had to do it, and honestly, you're doing a great job. Kitty Kins still likes me more, though.</p>
+    <p class="from">From Taeyang</p>
+  </article>
+  <button class="btn" data-next>See the pictures</button>
+</section>
+
+<section class="screen" data-for="photos1">
+  <div class="row">
+    <figure style="--a:.75"><img src="photos/mama-me.jpg" alt="Mama and Taeyang"></figure>
+    <figure style="--a:1.333"><img src="photos/breakfast.jpg" alt="Breakfast together"></figure>
+    <figure style="--a:.75"><img src="photos/mama-lena.jpg" alt="Mama and Lena"></figure>
+  </div>
+  <button class="btn" data-next>Next</button>
+</section>
+
+<section class="screen" data-for="photos2">
+  <div class="row">
+    <figure style="--a:1.333"><img src="photos/pool.jpg" alt="Mama and Lena at the pool"></figure>
+    <figure style="--a:.753"><img src="photos/piggyback.jpg" alt="A piggyback ride at night"></figure>
+    <figure style="--a:1.779"><img src="photos/lena-guitar.jpg" alt="Lena playing guitar"></figure>
+  </div>
+  <button class="btn" data-next>Next</button>
+</section>
+
+<section class="screen" data-for="kitty">
+  <h2>Kitty Kins</h2>
+  <div class="row">
+    <figure style="--a:.753"><img src="photos/kitty-stare.jpg" alt="Kitty Kins sitting on the counter"></figure>
+    <figure style="--a:.753"><img src="photos/kitty-nap.jpg" alt="Kitty Kins asleep on a blanket"></figure>
+    <figure style="--a:.753"><img src="photos/kitty-stretch.jpg" alt="Kitty Kins stretching"></figure>
+  </div>
+  <p class="note">says Merry Christmas, and that dinner is late.</p>
+  <button class="btn" data-next>One last thing</button>
+</section>
+
+<section class="screen final" data-for="final">
+  <div class="row small">
+    <figure style="--a:1"><img src="photos/baby.jpg" alt="Taeyang as a baby"></figure>
+    <figure style="--a:1.15"><img src="photos/little-us.jpg" alt="Taeyang and Lena when they were little"></figure>
+  </div>
+  <div class="logo">
+    <h2>Merry Christmas</h2>
+    <p class="sub">Love, Taeyang</p>
+  </div>
+  <button class="btn" id="again">Start again</button>
+</section>
+
+<button id="mute" aria-pressed="false">Music: on</button>
+<audio id="music" src="audio/silent-night.ogg" loop preload="auto"></audio>
+<script src="app.js"></script>
+</body>
+</html>
